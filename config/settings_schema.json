@@ -1,0 +1,56 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Build-X",
+    "theme_version": "1.0.0",
+    "theme_author": "Build-X Online",
+    "theme_documentation_url": "",
+    "theme_support_url": ""
+  },
+  {
+    "name": "General",
+    "settings": [
+      {
+        "type": "text",
+        "id": "whatsapp_url",
+        "label": "WhatsApp URL",
+        "info": "Full WhatsApp link, e.g. https://wa.me/27821234567",
+        "default": "https://wa.me/27000000000"
+      }
+    ]
+  },
+  {
+    "name": "Typography",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "heading_font",
+        "label": "Heading font",
+        "default": "playfair_display_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "body_font",
+        "label": "Body font",
+        "default": "helvetica_neue_n4"
+      }
+    ]
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_navy",
+        "label": "Navy (primary)",
+        "default": "#0F1E3C"
+      },
+      {
+        "type": "color",
+        "id": "color_amber",
+        "label": "Amber (accent)",
+        "default": "#F5A623"
+      }
+    ]
+  }
+]

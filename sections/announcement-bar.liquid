@@ -1,0 +1,21 @@
+{%- if section.settings.text != blank -%}
+<div class="announcement-bar">
+  <div class="container">
+    {{ section.settings.text }}
+  </div>
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Announcement bar",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Announcement text",
+      "default": "<p>🚚 Free delivery on orders over R1 500 &nbsp;|&nbsp; <a href=\"/collections/all\">Shop now →</a></p>"
+    }
+  ]
+}
+{% endschema %}

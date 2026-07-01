@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F1E3C">
+  <title>
+    {%- if template == 'index' -%}
+      {{ shop.name }} — Tools That Finish the Job
+    {%- elsif page_title -%}
+      {{ page_title }} | {{ shop.name }}
+    {%- else -%}
+      {{ shop.name }}
+    {%- endif -%}
+  </title>
+  {% if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+  <link rel="canonical" href="{{ canonical_url }}">
+  {{ content_for_header }}
+  {{ 'base.css' | asset_url | stylesheet_tag }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  {%- section 'announcement-bar' -%}
+  {%- section 'header' -%}
+
+  <main id="main-content" tabindex="-1">
+    {{ content_for_layout }}
+  </main>
+
+  {%- section 'footer' -%}
+
+  <!-- Mobile nav overlay -->
+  <div id="mobile-nav" class="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav-panel" role="dialog" aria-label="Mobile navigation">
+      <button id="mobile-nav-close" class="mobile-nav-close header-icon-btn" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <a href="/">Home</a>
+      <a href="/collections/all">Products</a>
+      <a href="/pages/about">About</a>
+      <a href="/pages/terms-and-conditions">T&Cs</a>
+      <a href="{{ settings.whatsapp_url }}" target="_blank" rel="noopener" class="btn btn-amber mt-2">WhatsApp us</a>
+    </nav>
+  </div>
+
+  {{ 'base.js' | asset_url | script_tag }}
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "general": {
+    "password_page": { "login_form_heading": "Enter password", "login_form_password_label": "Password", "login_form_submit": "Enter", "powered_by_shopify_html": "This shop will be powered by {{ shopify }}" }
+  },
+  "actions": { "add_to_cart": "Add to cart", "buy_it_now": "Buy now", "view": "View product", "continue_shopping": "Continue shopping", "checkout": "Checkout" },
+  "cart": { "general": { "title": "Your Cart", "empty": "Your cart is empty", "note": "Add a note to your order", "subtotal": "Subtotal", "shipping": "Shipping", "total": "Total" } },
+  "products": { "product": { "sold_out": "Sold out", "unavailable": "Unavailable", "quantity": { "label": "Quantity", "increase": "Increase", "decrease": "Decrease" } } }
+}

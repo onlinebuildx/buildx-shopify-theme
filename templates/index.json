@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "eyebrow": "South Africa's Tool Store",
+        "heading": "Tools That Finish the Job.",
+        "subtext": "Professional-grade INGCO power tools, hand tools and safety gear. Nationwide delivery via The Courier Guy.",
+        "cta_label": "Shop now",
+        "cta_url": "/collections/all",
+        "secondary_label": "Learn more",
+        "secondary_url": "/pages/about"
+      }
+    },
+    "featured-products": {
+      "type": "featured-products",
+      "settings": {
+        "title": "Featured Products",
+        "subtitle": "Professional-grade tools at honest prices.",
+        "product_limit": 4
+      }
+    },
+    "trust-strip": {
+      "type": "trust-strip",
+      "settings": {}
+    }
+  },
+  "order": ["hero", "featured-products", "trust-strip"]
+}

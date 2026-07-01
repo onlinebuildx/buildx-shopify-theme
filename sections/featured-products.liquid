@@ -1,0 +1,39 @@
+<section class="section" style="background:var(--white)">
+  <div class="container">
+    <div class="section-header-row section-header">
+      <div>
+        <h2 class="section-title">{{ section.settings.title | default: 'Featured <span>Products</span>' }}</h2>
+        <p class="section-sub">{{ section.settings.subtitle | default: 'Professional-grade tools at honest prices.' }}</p>
+      </div>
+      <a href="/collections/all" class="btn btn-outline btn-sm">View all products</a>
+    </div>
+
+    {%- assign collection = collections[section.settings.collection] -%}
+    {%- if collection != blank and collection.products_count > 0 -%}
+      <div class="product-grid">
+        {%- for product in collection.products limit: section.settings.product_limit -%}
+          {%- render 'product-card', product: product -%}
+        {%- endfor -%}
+      </div>
+    {%- else -%}
+      <div class="product-grid">
+        {%- for product in collections.all.products limit: section.settings.product_limit -%}
+          {%- render 'product-card', product: product -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured products",
+  "settings": [
+    { "type": "text",       "id": "title",         "label": "Section title",  "default": "Featured Products" },
+    { "type": "text",       "id": "subtitle",      "label": "Subtitle",       "default": "Professional-grade tools at honest prices." },
+    { "type": "collection", "id": "collection",    "label": "Collection" },
+    { "type": "range",      "id": "product_limit", "label": "Products to show", "min": 2, "max": 12, "step": 1, "default": 4 }
+  ],
+  "presets": [{ "name": "Featured products" }]
+}
+{% endschema %}
