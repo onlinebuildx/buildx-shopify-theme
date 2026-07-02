@@ -1,0 +1,29 @@
+<section class="dreams-banner">
+  <div class="dreams-banner-grid" aria-hidden="true"></div>
+  <div class="dreams-banner-overlay" aria-hidden="true"></div>
+  <div class="container">
+    <div class="dreams-banner-content">
+      <span class="eyebrow" style="color:var(--amber-deep)">Why we do this</span>
+      <h2>
+        {{ section.settings.heading_line1 }}
+        <span>{{ section.settings.heading_line2 }}</span>
+      </h2>
+      <p>{{ section.settings.subtext }}</p>
+      <a href="/collections/all" class="btn btn-amber btn-lg">
+        Start building
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Dreams banner",
+  "settings": [
+    { "type": "text",     "id": "heading_line1", "label": "Heading line 1", "default": "We don't just supply tools." },
+    { "type": "text",     "id": "heading_line2", "label": "Heading line 2 (amber)", "default": "We supply your dreams, your projects, your jobs." },
+    { "type": "textarea", "id": "subtext", "label": "Subtext", "default": "Every build starts somewhere — a dream, a deadline, a job that has to get done right. We exist to make sure you never have to compromise on the tools that get you there." }
+  ]
+}
+{% endschema %}
