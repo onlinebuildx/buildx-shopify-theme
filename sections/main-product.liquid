@@ -3,7 +3,8 @@
     <div class="breadcrumb">
       <a href="/">Home</a>
       <span>/</span>
-      <a href="/collections/{{ product.type | handleize | default: 'all' }}">{{ product.type | default: 'Products' }}</a>
+      {%- assign bc_collection = product.collections.first -%}
+      <a href="/collections/{{ bc_collection.handle | default: 'all' }}">{{ bc_collection.title | default: 'Products' }}</a>
       <span>/</span>
       <span>{{ product.title }}</span>
     </div>
